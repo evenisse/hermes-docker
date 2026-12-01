@@ -3,9 +3,9 @@
 The Nous Research Hermes agent image, with two things added: **rtk** output
 filtering to cut token consumption, and a hardened runtime posture.
 
-This repo builds the image. [`hermes-server`](../hermes-server) provisions the
-host that runs it — firewall, tailscale, sshd, and the Ansible role that
-deploys this stack.
+This repo builds the image. The [`infra`](https://github.com/evenisse/infra)
+Ansible repository provisions the host that runs it — firewall, tailscale,
+sshd, and the role that deploys this stack.
 
 ## Quick start
 
