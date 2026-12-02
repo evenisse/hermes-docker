@@ -1,5 +1,7 @@
 # Carries the dashboard password and any bot tokens.
 .env
+# Copies of it kept before an upgrade (.env.bak-<version>): same secrets, same rule.
+.env.bak-*
 
 # The agent's state: config.yaml, sessions, memories, skills, logs, API keys.
 # Back this up out of band -- never into git.
